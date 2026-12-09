@@ -1,0 +1,5 @@
+
+**/.git-inner-backup/
+**/dist/
+**/node_modules/
+**/.env
